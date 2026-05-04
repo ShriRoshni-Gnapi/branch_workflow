@@ -8,3 +8,6 @@ export function truncate(str, length = 10) {
 export function slugify(str) {
   return str.toLowerCase().replace(/\s+/g, "-");
 }
+export function countWords(str) {
+  return str.trim().split(/\s+/).length;
+}
